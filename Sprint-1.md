@@ -1,4 +1,4 @@
-**### 03/05 - Planificación **
+### 03/05 - Planificación
 
 Le dimos puntaje a las Historias de Usuario cargadas en Pivotal.
 -Registrar usuario: 3 puntos.
