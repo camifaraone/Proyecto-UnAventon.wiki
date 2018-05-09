@@ -21,7 +21,7 @@ Camila:
 * Problemas: relaciones en la base de datos.
 
 Matías:
-* ¿Qué hice? Página principal.
+* ¿Qué hice? Página principal, diseño de la página.
 * ¿Qué voy a hacer? Historias, validaciones, html's restantes.
 * Problemas: Ninguno.
 
