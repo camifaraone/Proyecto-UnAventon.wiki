@@ -19,11 +19,14 @@ Camila:
 * ¿Qué hice? Creé base de datos. Códigos de las historias registrar usuario, cerrar sesión, editar información perfil, iniciar sesión, ver perfil de usuario en php. Validación en js. Html.
 * ¿Qué voy a hacer? Cargar datos en la base de datos.
 * Problemas: relaciones en la base de datos.
+
 Matías:
 * ¿Qué hice? Página principal.
 * ¿Qué voy a hacer? Historias, validaciones, html's restantes.
 * Problemas: Ninguno.
+
 Felipe:
 * ¿Qué hice? Nada
 * ¿Qué voy a hacer? Historias, validaciones, html's restantes.
 * Problemas: Estuvo estudiando para parciales.
+***
