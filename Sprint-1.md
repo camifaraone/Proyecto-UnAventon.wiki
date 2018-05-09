@@ -28,5 +28,5 @@ Matías:
 Felipe:
 * ¿Qué hice? Nada
 * ¿Qué voy a hacer? Historias, validaciones, html's restantes.
-* Problemas: Estuvo estudiando para parciales.
+* Problemas: Estuve estudiando para parciales.
 ***
