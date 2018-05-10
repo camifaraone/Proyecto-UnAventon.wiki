@@ -1,1 +1,1 @@
-Welcome to the Proyecto-UnAventon wiki!
+La Wiki de UnAventón, proyecto de Ingeniería de Software II de la Facultad de Informática de la UNLP.
