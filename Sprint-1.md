@@ -18,7 +18,7 @@ Le dimos puntaje a las Historias de Usuario cargadas en Pivotal.
 Camila: 
 * ¿Qué hice? Creé base de datos. Códigos de las historias registrar usuario, cerrar sesión, editar información perfil, iniciar sesión, ver perfil de usuario en php. Validación en js. Html.
 * ¿Qué voy a hacer? Cargar datos en la base de datos.
-* Problemas: relaciones en la base de datos.
+* Problemas: Relaciones en la base de datos.
 
 Matías:
 * ¿Qué hice? Página principal, diseño de la página.
@@ -30,3 +30,47 @@ Felipe:
 * ¿Qué voy a hacer? Historias, validaciones, html's restantes.
 * Problemas: Estuve estudiando para parciales.
 ***
+### 16/05 - 2da Daily meeting
+Camila: 
+* ¿Qué hice? Cargar base de datos con información para poder probar historias. Modificaciones en historias: agregar usuario, perfil de usuario. Modificaciones en tablas de base de datos.
+* ¿Qué voy a hacer? Organizar diseño de página y hacer js de historias necesarias.
+* Problemas: Conexión de historias con base de datos.
+
+Matías:
+* ¿Qué hice? Solución a conexión de base de datos. Login, register correcto. Inicio de historias: detalle del viaje, ver viajes + menú de opciones.
+* ¿Qué voy a hacer? Historias: registrar vehículo, modificaciones necesarias en base de datos.
+* Problemas: Sobreescribí datos. 
+
+Felipe:
+* ¿Qué hice? Aprender a programar en PHP.
+* ¿Qué voy a hacer? Historia: crear viaje.
+* Problemas: Dificultades sobre el manejo de un servidor local y una base de datos local.
+***
+### 21/05 - 3ra Daily meeting
+Camila: 
+* ¿Qué hice? Modificaciones en perfil, editar perfil. Modificaciones en diseño del login, register, editar información, perfil + js de estos. 
+* ¿Qué voy a hacer? Html's de editar contraseña, ver auto, modificar auto con sus js. Modificación de html de iniciar sesión.
+* Problemas: Me sobreescribieron datos. Manejo de Sourcetree.
+
+Matías:
+* ¿Qué hice? Php de perfil de usuario, modificaciones en registrar vehículo. Modificaciones en base de datos. Pasaje de ID de usuario por url.
+* ¿Qué voy a hacer? Historias registrar auto y modificaciones necesarias.
+* Problemas: Pasaje de ID por url en algunas historias. Error con conexión a base de datos.
+
+Felipe:
+* ¿Qué hice? Html de registrar auto y crear viaje
+* ¿Qué voy a hacer? Modificaciones en js de editar contraseña.
+* Problemas: Estuve estudiando para otras materias.
+***
+### 23/05 - 4ta Daily meeting
+Camila:
+* ¿Qué hice? Modificaciones en historias de mi cuenta y editar información del usuario. Diseño de html's editar contraseña, ver auto y modificar auto + js de éstos.
+* ¿Qué voy a hacer?: Juntarnos en grupo para organizar la página y ver que nos falta.
+* Problemas: No pude asistir a clases por viaje.
+
+Matías y Felipe:
+* ¿Qué hicieron? Mostraron como iban con la página.
+* ¿Qué voy a hacer? Juntarnos en grupo para organizar la página y ver que falta.
+* Problemas: Pasaje ID para registrar un auto.
+***
+
