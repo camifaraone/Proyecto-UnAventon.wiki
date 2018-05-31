@@ -73,4 +73,21 @@ Matías y Felipe:
 * ¿Qué voy a hacer? Juntarnos en grupo para organizar la página y ver que falta.
 * Problemas: Pasaje ID para registrar un auto.
 ***
+### 30/05 - 5ta Daily meeting
+Camila:
+* ¿Qué hice? Html "mis viajes" + "información del sitio" . Edité html "mi perfil" a éste le agregué datos de mis autos. Modifiqué el footer de algunas historias. Hice referencias de js a historias. Cree js de "auto validar". Model y controller de editar contraseña. Funciona tabla viajes. Funcionan href y botones.
+* ¿Qué voy a hacer?: Hacer la primera presentación de la página. Editar el diseño de "crear viaje" y "registrar auto".
+* Problemas: Varias cosas no funcionan.
+
+Matías:
+* ¿Qué hicieron? Vista y botón del modificar auto listas. Eliminación de vehículo. Mostrar vehículos de cada usuario. Cambios en registrar auto. Cambios en editar perfil.
+* ¿Qué voy a hacer? Model de mis viajes. Arreglar "modificar auto".
+* Problemas: Falta que funcionen algunas cosas.
+
+Felipe:
+* ¿Qué hicieron? Chequeo fecha del viaje. Calificar usuario. Acomodó referencias. Cambios en mostrar viajes.
+* ¿Qué voy a hacer? Detalles que resten.
+* Problemas: Falta que funcionen cosas.
+***
+
 
