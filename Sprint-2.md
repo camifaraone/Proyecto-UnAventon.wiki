@@ -7,7 +7,7 @@ Le dimos puntaje a las Historias de Usuario cargadas en Pivotal.
 
 ***
 
-### 17/06 - PRimera Daily Miting
+### 17/06 - 1ra Daily Meeting
 
 Camila:
 •	¿Qué hice? Js, html, model y controller de viaje ocasional y viaje periódico.Modifiqué el html de newtrip.Modifiqué js de editar contraseña. Modificaciones de diseño. Modificaciones en tabla de viajes, funciona por fecha y en mis viajes muestra correctamente los viajes que publicó cada usuario. Agregué foto a mi perfil.
