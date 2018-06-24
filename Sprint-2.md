@@ -23,3 +23,22 @@ Felipe:
 • ¿Que hice? html de modificar viaje , modificacion de la entrega de Riesgos.
 • ¿Que voy hacer? chequeos con Js y buscar errores en el funcionamiento de la pagina.
 Problemas: falta de tiempo por Estudio 
+
+***
+
+### 24/06 - 2da Daily Meeting
+
+Camila : 
+• ¿Que hice? Alert de mailrepetido para registrarse. acomodo tabla de viajes del index --> BDD. eliminar viaje ( view, controller y model).
+• ¿Que voy a hacer? Modificar el editar viaje para que me traiga los datos de la BDD, modificar editar usuario para poder cargar foto.
+• Problemas : No puedo poner un mensaje de alerta en eliminar vehiculo.
+
+Matias : 
+• ¿Que hice? Arreglo en la seleccion de vehiculo, modificaciones el la BDD ( campos inutilizados) , correcta eliminacion de vehiculo, verificacion de email repetido con php, correciones en el precio por asiento del index y creacion del viaje ocasional.
+• ¿ Que voy a hacer? acomodar el postularse como acompañante, corregir el "ver mis viajes" ya que no trae todos los viajes y modificacion de viajes con php.
+• Problemas : no puedo poner un alert en eliminar vehiculo y no se como hacer el viaje periodico.
+
+Felipe : 
+• ¿ Que hice? Chequeo de los horarios de dos viajes 
+• ¿ Que voy a hacer? no se sabe
+• Problemas : acumulacion de cosas por hacer en otras materias   
