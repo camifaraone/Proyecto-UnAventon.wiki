@@ -42,3 +42,23 @@ Felipe :
 • ¿ Que hice? Chequeo de los horarios de dos viajes 
 • ¿ Que voy a hacer? no se sabe
 • Problemas : acumulacion de cosas por hacer en otras materias   
+
+
+***
+
+### 27/06 - 3ra Daily Meeting
+
+Camila : 
+• ¿Que hice? foto en el perfil del usuario , en el editar datos del usuario, y registrar usuario. modificaciones en el index. modificaciones en el js de validar email. HTML completo al no poder publicar viaje por falta de pago. Inicio de calificaciones de usuario. detalles en el html de postularse como acompañante.
+• ¿Que voy a hacer? modificar eliminar viaje, modificar editar viaje, solucionar errores varios.
+• Problemas : errores en el eliminar viaje ( se apreta el boton rechazar y el viaje es eliminado de todas maneras). problemas con los IF en diferentes referencias. problemas con el calificar
+
+Matias : 
+• ¿Que hice? finalizacion de editar vehiculo. modificaciones en misviajes, eliminar viaje y editar viaje. PHP de editar viaje. inicio de viaje periodico. comprobacion de estado pago para crear viajes. postularse como acompañante completo. solucion de errores varios.
+•¿Que voy a hacer? terminar el editar viaje, terminar viaje periodico, comprobacion de gente postulada a un viaje para poder modificarlo.
+• Problemas : errores en el editar viaje( idvehiculo, origen y destino no pasan por POST), error en el eliminar viaje ( se apreta el boton rechazar y el viaje es eliminado de todas maneras). errores visuales en "crear viaje" y "postularse" ( solo visual)
+
+Felipe : 
+• ¿Que hice? termino de chequear si se superponen 2 viajes. parte del html de "postularse como acompañante".
+• ¿Que voy a hacer? formas de realizar el viaje periodico
+• Problemas : Parcial de orientacion a objetos del dia 27/06. 
