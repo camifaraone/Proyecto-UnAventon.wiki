@@ -1,4 +1,4 @@
-### 12/06 - Planificación
+### 13/07 - Planificación
 Le dimos puntaje a las Historias de Usuario cargadas en Pivotal.
 
 * Alta postulación viaje: 3 puntos
