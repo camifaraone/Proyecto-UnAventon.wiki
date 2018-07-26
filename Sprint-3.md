@@ -1,3 +1,41 @@
+### 25/7 - Daily meeting 5
+
+Matias: 
+- Que hice: Buscador
+- Que voy a hacer: 
+- Problemas: Ninguno relevante.
+
+Camila:
+- Que hice: Preguntas y respuestas
+- Que voy a hacer: Realizar pago
+- Problemas: Niguno relevante.
+
+Felipe:
+- Que hice: Hacer viaje periodico
+- Que voy a hacer: Realizar pago
+- Problemas: Niguno relevante.
+
+***
+
+### 21/7 - Daily meeting 4
+
+Matias: 
+- Que hice: Buscador
+- Que voy a hacer: Buscador
+- Problemas: Ninguno relevante.
+
+Camila:
+- Que hice: Preguntas y respuestas
+- Que voy a hacer: Preguntas y respuestas.
+- Problemas: Niguno relevante.
+
+Felipe:
+- Que hice: Hacer viaje periodico
+- Que voy a hacer: Hacer viaje periodico
+- Problemas: Niguno relevante.
+
+***
+
 ### 17/7 - Daily meeting 3
 
 Matias: 
